@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "rafael.controlcenter",
+  "name": "Control Center",
+  "version": "1.0.0",
+  "author": "rafaelnuansa",
+  "license": "MIT",
+  "description": "Quick toggles, media, brightness and volume in one card",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": { "displayName": "Control Center", "description": "Quick toggles, media, brightness and volume", "category": "System", "allowMultiple": false, "defaultSection": "right" }
+}
